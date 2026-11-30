@@ -1,0 +1,28 @@
+{
+  "_doc": "One entry per series. gates run in this order; a gate can be approved only after every earlier gate is approved or skipped. Optional per series: autofix (bool, default false) and maxFix (default 2) for the post-render fix loop; a job's own flag (job.mjs flag) wins. See shared/docs/studio-architecture.md.",
+  "turns-out": {
+    "name": "Sessiz Bilim / Silent Science",
+    "bible": "projects/turns-out/BIBLE.md",
+    "root": "~/golem/projects/turns-out/engine",
+    "channels": [
+      "meger",
+      "turnsout"
+    ],
+    "postPrefix": "sessiz-bilim-",
+    "gates": [
+      "script",
+      "claims",
+      "stills",
+      "render",
+      "delivered"
+    ],
+    "checks": {
+      "claims": {
+        "cwd": "~/golem/projects/turns-out/engine",
+        "cmd": "node scripts/claims.js episodes/{match}.json"
+      }
+    },
+    "autofix": true,
+    "maxFix": 3
+  }
+}
