@@ -176,9 +176,9 @@ flowchart LR
 
 ---
 
-## Related: Planner
+## Related: Planner ([eaaslan/planner-engine](https://github.com/eaaslan/planner-engine))
 
-A personal planning engine built the same way, in two days:
+A personal planning engine built the same way, in two days. The code is public:
 - **event-sourced:** append-only JSONL per device, synced through git without conflicts
 - a **deterministic** day scheduler as a pure function, with 68 tests
 - an **MCP server** with 25 tools, so any Claude session can run my day in plain language
